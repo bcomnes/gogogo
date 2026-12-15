@@ -1,4 +1,4 @@
-github.com/bcomnes/goversion/v2 v2.4.1 h1:1QlmURMjeAtw3VnCr4rjWCk2LIxJG7eL5aPX0OeV428=
-github.com/bcomnes/goversion/v2 v2.4.1/go.mod h1:pDkWrZ++BgkGGrILUyA1nDxmZ126AYBHx8/mHEC/xcc=
-golang.org/x/mod v0.40.0 h1:hUv+3cXcdRHz08UmSiOob7sadHig73uo5bkXxQ/tvUs=
-golang.org/x/mod v0.40.0/go.mod h1:0/weTWkPWGBikyTWAX3dkjVztMmBA5hM0DH6BElSupE=
+github.com/bcomnes/goversion/v2 v2.5.2 h1:uNnQIEA/roFAYjulK8z4MW1Y+hPlIhSBdJ/ZemPHmeg=
+github.com/bcomnes/goversion/v2 v2.5.2/go.mod h1:98N7fm1uKCCqtN0USnemGYnohxkWjWGyJWwoImic8qs=
+golang.org/x/mod v0.42.0 h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=
+golang.org/x/mod v0.42.0/go.mod h1:u5fzIrRInkL8MaO1cbRkUHT64v303YIT5KEqpNr7jRs=
